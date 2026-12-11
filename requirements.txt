@@ -1,0 +1,17 @@
+# Direct dependencies; exact original environment is not fully recorded.
+# Install a PyTorch build compatible with your CUDA/driver when using a GPU.
+numpy
+pandas
+torch
+transformers
+huggingface-hub
+pyarrow
+Pillow
+scikit-learn
+scipy
+matplotlib
+tqdm
+gdown
+tabulate
+ipython
+jupyterlab

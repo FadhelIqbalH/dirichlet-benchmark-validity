@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this research software, please cite the associated manuscript."
+title: "Do Dirichlet Benchmarks Choose the Right Adaptation Strategy for a Target Institution in Federated Medical Image Classification?"
+type: software
+authors:
+  - family-names: Ekaputra
+    given-names: Danish Rafie
+  - family-names: Hidayatullah
+    given-names: Fadhel Iqbal
+  - family-names: Putri P.
+    given-names: Regina Avril
+  - family-names: Putri P.
+    given-names: Keira Myeisharinna
